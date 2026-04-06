@@ -1,6 +1,7 @@
 package org.example.controller;
 
 import org.example.adapter.HdmiVgaAdapter;
+import org.example.adapter.HdmiVgaAdapter2;
 import org.example.implementations.SuperVP;
 import org.example.implementations.hdmi.LaptopMonitor;
 import org.example.implementations.hdmi.VideoProjector;
@@ -32,6 +33,14 @@ public class App {
 
         laptop.setHdmi(new SuperVP());
         laptop.print("Hello World 5");
+
+        HdmiVgaAdapter2 hdmiVgaAdapter22 = new HdmiVgaAdapter2();
+
+        //hdmiVgaAdapter22.hdmiPrint("Hello World 6");
+        laptop.setHdmi(hdmiVgaAdapter22);
+        laptop.print("Hello World 7");
+
+
 
     }
 }
