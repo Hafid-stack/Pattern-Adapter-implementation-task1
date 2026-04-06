@@ -1,7 +1,6 @@
-package org.example.implementations;
+package org.example.controller;
 
 import org.example.interfaces.Hdmi;
-import org.example.interfaces.Vga;
 
 public class Laptop  {
 

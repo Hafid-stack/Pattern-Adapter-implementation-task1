@@ -1,4 +1,4 @@
-package org.example.implementations;
+package org.example.implementations.hdmi;
 
 import org.example.interfaces.Hdmi;
 
